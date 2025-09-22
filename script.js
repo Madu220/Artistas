@@ -58,3 +58,4 @@ function mostrar(id) {
     document.getElementById('pais').innerHTML = "<b>Origem:</b> " + cantor.pais
     document.getElementById('link').innerHTML = `<a href="${cantor.link}" target="_blank">Visite a loja/site</a>`
 }
+cosole.log(cantores)
